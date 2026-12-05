@@ -1,0 +1,11 @@
+{
+  "title": "Futuristic Portfolio Design",
+  "description": "Showcase web graphic and motion design projects with an animated futuristic portfolio that highlights creativity and professional skills.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
